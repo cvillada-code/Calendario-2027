@@ -33,6 +33,10 @@ Descarga el archivo ".zip" desde la sección de Releases
 
 Descomprime el archivo en la ruta que deses.
 
+El empaquetado consta del ejecutable "Calendario_2027_v1501.exe
+Y la carpeta con las dependencias necesarias "_internal"
+Tal cual, como se observa en la última imagen.
+
 Ejecuta el archivo ".exe"
 
 
