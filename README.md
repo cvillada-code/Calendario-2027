@@ -24,7 +24,8 @@ Puedes descargar la versión más reciente desde aquí:
 ## 👉 Descargar última versión
  📦 Descargar
 
-[![Descargar](https://img.shields.io/badge/Descargar-v14.14-blue?style=for-the-badge&logo=github)](https://github.com/cvillada-code/Calendario-2026/releases)
+[![Descargar](https://img.shields.io/badge/Descargar-v15.01-blue?style=for-the-badge&logo=github)](https://github.com/cvillada-code/Calendario-2027/releases/tag/v15.01/releases)
+
 
 ## 🛠️ Cómo usar
 
@@ -48,6 +49,8 @@ Integración con Outlook (win32com)
 ![Primera imágen](images/001.png)
 
 ![Segunda imágen](images/002.png)
+
+![Tercera imágen](images/003.png)
 
 
 ##
